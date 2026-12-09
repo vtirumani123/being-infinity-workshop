@@ -23,3 +23,15 @@
     background-color:pink;
     cursor:pointer;
 }
+#navbar{
+    text-align: center;
+    padding: 10px;
+    border-style: solid;
+    background-color: burlywood;
+    margin-bottom: 40px;
+}
+#navbar a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
